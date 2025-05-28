@@ -12,7 +12,6 @@ class NotifyService < BaseService
     quoted_update
     poll
     status
-    reaction
     moderation_warning
     severed_relationships
     annual_report
