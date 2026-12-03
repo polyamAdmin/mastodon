@@ -918,6 +918,20 @@ code {
     }
   }
 
+  &.left-align {
+    text-align: start;
+    padding: 20px 20px 30px;
+
+    svg {
+      display: inline-block;
+      margin: 5px;
+    }
+
+    .lower-padding {
+      padding: 0 0 8px;
+    }
+  }
+
   p {
     margin-bottom: 15px;
   }
@@ -972,6 +986,10 @@ code {
       text-decoration: underline;
     }
   }
+}
+
+.indent {
+  padding: 0 25px;
 }
 
 .flash-message-stack {
@@ -1573,4 +1591,28 @@ code {
   .button {
     width: 100%;
   }
+}
+
+.strike-card.preview {
+  color: var(--color-text-secondary);
+  background: var(--color-bg-brand-softest);
+  font-size: 14px;
+}
+
+.moderation-action-header {
+  h1 {
+    display: inline;
+  }
+
+  select#admin_account_action_type.select.optional {
+    padding: 7px;
+  }
+
+  div.input.select.optional.admin_account_action_type {
+    display: inline;
+  }
+}
+
+.new_admin_account_action .filters {
+  height: 20px;
 }

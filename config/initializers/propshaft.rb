@@ -7,5 +7,8 @@ Rails.application.config.assets.paths << Rails.root.join('app', 'javascript', 's
 # Material Design icons
 Rails.application.config.assets.paths << Rails.root.join('app', 'javascript', 'material-icons')
 
+# Phosphor icons
+Rails.application.config.assets.paths << Rails.root.join('app', 'javascript', 'phosphor-icons')
+
 # Font Awesome icons
 Rails.application.config.assets.paths << Rails.root.join('app', 'javascript', 'awesome-icons')
