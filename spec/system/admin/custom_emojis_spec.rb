@@ -111,7 +111,8 @@ RSpec.describe 'Admin::CustomEmojis' do
     end
 
     def select_location(location)
-      within '.filters' do
+      # Polyam: First-child as otherwise ambiguous
+      within '.filters > :first-child' do
         click_on I18n.t("admin.accounts.location.#{location}")
       end
     end
