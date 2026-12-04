@@ -159,6 +159,7 @@ export default tseslint.config([
     'streaming/**/*',
     '.bundle/**/*',
     'storybook-static/**/*',
+    'app/javascript/mastodon/**/*',
   ]),
   react.configs.flat.recommended,
   react.configs.flat['jsx-runtime'],
