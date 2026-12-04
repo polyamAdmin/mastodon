@@ -14,6 +14,8 @@ module.exports = {
     'public/packs-test/**/*',
     'public/assets/**/*',
     'coverage/**/*',
+    'app/javascript/styles/mastodon/**/*',
+    'app/javascript/mastodon/**/*',
   ],
   reportDescriptionlessDisables: true,
   reportInvalidScopeDisables: true,
