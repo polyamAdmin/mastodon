@@ -44,6 +44,10 @@
     "/app/javascript/flavours/polyam/locales/*.json",
     "/config/locales-polyam",
 
+    // Ignore vanilla
+    "/app/javascript/mastodon",
+    "/app/javascript/styles/mastodon",
+
     // do not reformat JS files as this will change too many files and cause merge conflicts with open PRs and forks
     "app/javascript/**/*.js",
     "app/javascript/**/*.jsx",
