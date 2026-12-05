@@ -77,11 +77,6 @@ en:
       limit_reached: Maximum number of active invites reached
     table:
       comment: Comment
-  notification_mailer:
-    reaction:
-      body: "%{name} reacted to your toot:"
-      subject: "%{name} reacted to your toot"
-      title: New reaction
   preferences:
     notifications: Notifications
   regex_validator:
