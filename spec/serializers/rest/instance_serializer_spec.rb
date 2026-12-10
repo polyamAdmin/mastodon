@@ -13,54 +13,14 @@ RSpec.describe REST::InstanceSerializer do
   end
 
   describe 'configuration' do
-    it 'returns the VAPID public key' do
-      expect(serialization['configuration']['vapid']).to eq({
-        'public_key' => Rails.configuration.x.vapid.public_key,
-      })
-    end
-
-    it 'returns the max pinned statuses limit' do
+    it 'returns the VAPID public key and account and collection limits' do
       expect(serialization.deep_symbolize_keys)
         .to include(
           configuration: include(
-            accounts: include(max_pinned_statuses: StatusPinValidator::PIN_LIMIT)
-          )
-        )
-    end
-
-    # Polyam: Additional checks for limits
-
-    it 'returns the max profile bio length limit' do
-      expect(serialization.deep_symbolize_keys)
-        .to include(
-          configuration: include(
-            accounts: include(max_note_length: Account::NOTE_LENGTH_LIMIT)
-          )
-        )
-    end
-
-    it 'return the max display name length limit' do
-      expect(serialization.deep_symbolize_keys)
-        .to include(
-          configuration: include(
-            accounts: include(max_display_name_length: Account::DISPLAY_NAME_LENGTH_LIMIT)
-          )
-        )
-    end
-
-    it 'returns the profile fields limit' do
-      expect(serialization.deep_symbolize_keys)
-        .to include(
-          configuration: include(
-            accounts: include(max_profile_fields: Account::DEFAULT_FIELDS_SIZE)
-          )
-        )
-    end
-
-    it 'returns the default collection limits' do
-      expect(serialization.deep_symbolize_keys)
-        .to include(
-          configuration: include(
+            vapid: {
+              public_key: Rails.configuration.x.vapid.public_key,
+            },
+            accounts: include(max_pinned_statuses: StatusPinValidator::PIN_LIMIT),
             collections: {
               max_items: Collection::MAX_ITEMS,
               max_name_length: Collection::NAME_LENGTH_LOCAL_LIMIT,

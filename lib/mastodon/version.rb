@@ -17,7 +17,7 @@ module Mastodon
     end
 
     def default_prerelease
-      'alpha.7' # Polyam: Comment to force merge conflict
+      'alpha.8' # Polyam: Comment to force merge conflict
     end
 
     def prerelease
@@ -45,7 +45,7 @@ module Mastodon
 
     def api_versions
       {
-        mastodon: 12,
+        mastodon: 13,
         glitch: 1,
       }
     end
