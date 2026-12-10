@@ -6,14 +6,9 @@ import { msw } from 'msw/vite';
 const config: StorybookConfig = {
   stories: [
     {
-      directory: '../app/javascript/mastodon',
+      directory: '../app/javascript/flavours/polyam',
       files: '**/*.stories.@(js|jsx|mjs|ts|tsx)',
-      titlePrefix: 'Vanilla',
-    },
-    {
-      directory: '../app/javascript/flavours/glitch',
-      files: '**/*.stories.@(js|jsx|mjs|ts|tsx)',
-      titlePrefix: 'Glitch',
+      titlePrefix: 'Polyam',
     },
   ],
   addons: [
