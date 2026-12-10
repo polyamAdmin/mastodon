@@ -29,7 +29,8 @@
 .with-zig-zag-decoration {
   isolation: isolate;
 
-  .modal-layout__mastodon::after {
+  // Polyam: Don't tie to a specific class
+  &::after {
     content: '';
     position: absolute;
     inset: auto 0 0;
