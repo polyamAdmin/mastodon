@@ -6,11 +6,6 @@ class Themes
   DISABLED_THEMES = ENV.fetch('DISABLED_SKINS', '').split(/\s*,\s*/).delete_if { |s| %w(system default mastodon-light).include?(s) }
   ENABLED_FLAVOURS = ENV.fetch('ENABLED_FLAVOURS', 'polyam').split(/\s*,\s*/)
 
-  THEME_COLORS = {
-    dark: '#181820',
-    light: '#ffffff',
-  }.freeze
-
   def initialize
     @flavours = {}
 

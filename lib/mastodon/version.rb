@@ -17,7 +17,7 @@ module Mastodon
     end
 
     def default_prerelease
-      'alpha.8' # Polyam: Comment to force merge conflict
+      'alpha.9' # Polyam: Comment to force merge conflict
     end
 
     def prerelease
