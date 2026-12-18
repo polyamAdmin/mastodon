@@ -22,7 +22,7 @@ SimpleNavigation::Configuration.run do |navigation|
       s.item :other, navigation_label('tune', t('preferences.other')), settings_preferences_other_path
     end
 
-    n.item :flavours, navigation_label('brush', t('settings.flavours')), settings_flavour_path do |flavours|
+    n.item :flavours, navigation_label('brush', t('settings.flavours')), settings_flavours_path do |flavours|
       Themes.instance.flavours.each do |flavour|
         flavours.item flavour.to_sym, navigation_label('star-fill', t("flavours.#{flavour}.name", default: flavour)), settings_flavour_path(flavour)
       end
